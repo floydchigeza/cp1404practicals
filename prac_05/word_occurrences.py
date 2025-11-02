@@ -5,7 +5,7 @@ Estimate: 22 minutes
 Actual:27 minutes
 """
 
-text = input("Text: ").lower() #Makes the input case-sensitive
+text = input("Text: ").lower() #Makes the input case-insensitive
 words = text.split() #split into a list of words
 word_counts = {}
 

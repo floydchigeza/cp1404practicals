@@ -16,12 +16,12 @@ def main():
     email_to_name = {}
     email = input("Email: ")
     while email != "":
-        name = get_name_from_email(email)
+        name = get_name_from_email(email).strip()
         confirmation = input(f"Is your name {name}? (Y/n) ").strip().lower()
         if confirmation == "n":
             name = input("Name: ").title()
         email_to_name[email] = name
-        email = input("Email: ")
+        email = input("Email: ").strip()
 
     # Print results
     print()

@@ -17,10 +17,6 @@ COLOUR_TO_HEX = {"ABSOLUTE ZERO": "#0048ba",
                  "ICEBERG": "#71a6d2"}
 
 
-for colour, hex_code in COLOUR_TO_HEX.items():
-    print(f"{colour:4} is {hex_code} ")
-
-print(COLOUR_TO_HEX)
 
 state_code = input("Enter a colour from the list above").upper()
 while state_code != "":
