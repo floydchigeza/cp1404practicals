@@ -9,7 +9,7 @@ from kivy.app import App
 from kivy.lang import Builder
 from kivy.core.window import Window
 
-__author__ = 'Flynn Chigeza'
+__author__ = 'Floyd Chigeza'
 
 
 class SquaringApp(App):
